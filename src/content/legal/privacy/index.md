@@ -3,13 +3,14 @@ path: '/privacy'
 title: 'Privacy Policy'
 ---
 
-Posted: December 4, 2026
+Posted: December 11, 2026
 
-Effective: December 4, 2026
+Effective: December 11, 2026
 
 This policy describes what UserLAnd Technologies, LLC ("we") collects when you use our Android apps
 (UserLAnd, its standalone Linux apps and our game apps) and UserLAnd Cloud, why, on what legal
-basis, how long we keep it, and what you can do about it. We are the controller of this data.
+basis, how long we keep it, and what you can do about it. We are the controller of this data. In
+the EU, the EEA and the UK, our representative is DataRep (see below).
 
 ## The apps
 
@@ -124,10 +125,63 @@ UK, you have the right to:
 
 Residents of California and other places have similar rights. To use any of them, email
 [support@userland.tech](mailto:support@userland.tech) from the email address of your Google account
-(or tell us which account it is, and we'll confirm it's yours). We answer within one month.
+(or tell us which account it is, and we'll confirm it's yours). In the EU, the EEA or the UK you
+can also go through our representative instead (see below). We answer within one month.
 
 You also have the right to complain to a data protection authority, for example the one in the
 country where you live or work.
+
+## Our representative in the EU, the EEA and the UK
+
+We have appointed DataRep (Data Protection Representative Limited, trading as DataRep) as our data
+protection representative in the European Union and the European Economic Area, under Article 27
+of the GDPR, and in the United Kingdom, under Article 27 of the UK GDPR. If you are in one of these
+countries, you can contact DataRep instead of us with a question about your personal data, or to
+use any of your rights:
+
+- email [datarequest@datarep.com](mailto:datarequest@datarep.com), with "UserLAnd Technologies,
+  LLC" in the subject line;
+- use DataRep's web form at [datarep.com/data-request](https://www.datarep.com/data-request); or
+- write to DataRep at the address for your country, below.
+
+**Address letters to "DataRep", not to UserLAnd Technologies, LLC,** or they may not reach DataRep,
+and say in the letter that it is about UserLAnd Technologies, LLC. Before acting on a request we
+may ask for proof of your identity, so that we give your data only to you. DataRep's
+[privacy notice](https://www.datarep.com/privacy-policy) explains how it handles what you send it.
+
+| Country | Address |
+|---|---|
+| Austria | DataRep, City Tower, Brückenkopfgasse 1/6. Stock, Graz, 8020, Austria |
+| Belgium | DataRep, Rue des Colonies 11, Brussels, 1000, Belgium |
+| Bulgaria | DataRep, 25 Vitosha blvd. Fl. 2, office 4, 1000, Sofia, Bulgaria |
+| Croatia | DataRep, Ground & 9th Floor, Hoto Tower, Savska cesta 32, Zagreb, 10000, Croatia |
+| Cyprus | DataRep, Victory House, 205 Archbishop Makarios Avenue, Limassol, 3030, Cyprus |
+| Czech Republic | DataRep, Platan Office, 28. Října 205/45, Floor 3&4, Ostrava, 70200, Czech Republic |
+| Denmark | DataRep, Lautruphøj 1-3, Ballerup, 2750, Denmark |
+| Estonia | DataRep, 2nd Floor, Tornimae 5, Tallinn, 10145, Estonia |
+| Finland | DataRep, Luna House, 5.krs, Mannerheimintie 12 B, Helsinki, 00100, Finland |
+| France | DataRep, 72 rue de Lessard, Rouen, 76100, France |
+| Germany | DataRep, 3rd and 4th floor, Altmarkt 10 B/D, Dresden, 01067, Germany |
+| Greece | DataRep, Ippodamias Sq. 8, 4th floor, Piraeus, Attica, Greece |
+| Hungary | DataRep, 1054 Honved street, 8 1/2, Budapest, Hungary |
+| Iceland | DataRep, Laugavegur 13, 101 Reykjavik, Iceland |
+| Ireland | DataRep, 77 Camden Street Lower, Dublin, D02 XE80, Ireland |
+| Italy | DataRep, Viale Giorgio Ribotta 11, Piano 1, Rome, Lazio, 00144, Italy |
+| Latvia | DataRep, 4th & 5th floors, 14 Terbatas Street, Riga, LV-1011, Latvia |
+| Liechtenstein | DataRep, City Tower, Brückenkopfgasse 1/6. Stock, Graz, 8020, Austria |
+| Lithuania | DataRep, 44A Gedimino Avenue, 01110 Vilnius, Lithuania |
+| Luxembourg | DataRep, BPM 335368, Banzelt 4 A, 6921, Roodt-sur-Syre, Luxembourg |
+| Malta | DataRep, Tower Business Centre, 2nd floor, Tower Street, Swatar, BKR4013, Malta |
+| Netherlands | DataRep, De Nieuwe Erven 3 Unit – 15162, 5431 NV Cuijk, Netherlands |
+| Norway | DataRep, C.J. Hambros Plass 2c, Oslo, 0164, Norway |
+| Poland | DataRep, Budynek Fronton ul Kamienna 21, Krakow, 31-403, Poland |
+| Portugal | DataRep, Torre de Monsanto, Rua Afonso Praça 30, 7th floor, Algès, Lisbon, 1495-061, Portugal |
+| Romania | DataRep, 15 Piaţa Charles de Gaulle, nr. 1-T, Bucureşti, Sectorul 1, 011857, Romania |
+| Slovakia | DataRep, Apollo Business Centre II, Block E / 9th floor, 4D Prievozska, Bratislava, 821 09, Slovakia |
+| Slovenia | DataRep, Trg. Republike 3, Floor 3, Ljubljana, 1000, Slovenia |
+| Spain | DataRep, Calle de Manzanares 4, Madrid, 28005, Spain |
+| Sweden | DataRep, S:t Johannesgatan 2, 4th floor, Malmo, SE - 211 46, Sweden |
+| United Kingdom | DataRep, 107-111 Fleet Street, London, EC4A 2AB, United Kingdom |
 
 ## Children
 
@@ -145,4 +199,5 @@ effect.
 ## Contact
 
 Questions or concerns about privacy? Email [support@userland.tech](mailto:support@userland.tech).
-UserLAnd Technologies, LLC, 10258 SW 67th Ave., Tigard, OR 97223, USA.
+UserLAnd Technologies, LLC, 10258 SW 67th Ave., Tigard, OR 97223, USA. In the EU, the EEA or the
+UK, you can also contact our representative, DataRep (see above).

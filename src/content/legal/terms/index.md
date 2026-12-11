@@ -3,7 +3,7 @@ path: '/terms'
 title: 'Terms of Use'
 ---
 
-Effective: November 20, 2026
+Effective: December 11, 2026
 
 These terms apply to the Android apps of UserLAnd Technologies, LLC ("we"): UserLAnd, its standalone
 Linux apps and our game apps, and to UserLAnd Cloud. By using them you agree to these terms and to
@@ -11,10 +11,9 @@ our [privacy policy](/privacy/).
 
 ## The apps
 
-UserLAnd is open source; its source code is on [GitHub](https://github.com/CypherpunkArmory/UserLAnd)
-under its own license. The Linux distributions, packages and programs it installs, and the games
-our game apps load, belong to their authors and come with their own licenses. You are responsible
-for complying with them.
+The Linux distributions, packages and programs our apps install, and the games our game apps load,
+belong to their authors and come with their own licenses. You are responsible for complying with
+them.
 
 Some features, and support for our work, are offered as purchases or subscriptions through Google
 Play. Google Play handles payment, renewal, cancellation and refunds under its own terms.
@@ -62,10 +61,54 @@ We may limit, suspend or close an account that breaks these rules, puts others a
 pay, normally with notice unless the problem is urgent or the law prevents it. Running time or
 paid periods lost to suspension for breaking these rules aren't refunded.
 
+**How we enforce these rules.** Our servers count each machine's network connections (they don't
+read what is sent). A machine that looks like it is attacking other systems is paused
+automatically; the third time in a day it is stopped until one of us has looked into it. We also
+act on reports (see below) and on problems we find while running the service. Anything more, such
+as suspending or closing an account, is decided by a person. When we restrict your machine or
+account, we email you what we did and for how long, why (what happened, and the rule or law it
+breaks), and whether it was decided automatically. If you disagree, reply to the email and a
+person will review the decision. You can also take it to court.
+
+**Reporting illegal content.** Anyone can tell us about content or activity on UserLAnd Cloud that
+they believe is illegal, or that breaks these terms, by emailing
+[support@userland.tech](mailto:support@userland.tech). Please include:
+
+- why you believe it is illegal, in enough detail for us to assess it;
+- where you found it: for example the IP address, link or server, and when;
+- your name and email address (not needed to report child sexual abuse material); and
+- a statement that you believe, in good faith, that your report is accurate and complete.
+
+We confirm that we received your report, review it carefully and objectively, and tell you what we
+decided and how you can challenge it.
+
 **Changes to the service.** We may change UserLAnd Cloud: its plans, limits, regions, images and
 features. We will tell you in the app before a change that reduces what your current plan
 includes, and you may cancel. If we ever shut UserLAnd Cloud down, we will give at least
 30 days' notice so you can copy your data off, and refund any unused prepaid period.
+
+## Contacts under the EU Digital Services Act
+
+**Our single point of contact,** for authorities of the EU member states, the European Commission,
+the European Board for Digital Services and anyone who uses our services, is
+[support@userland.tech](mailto:support@userland.tech), or by post to the address at the end of
+these terms. Write to us in English. A person reads and answers every message.
+
+**Our legal representative in the EU.** We are not established in the EU, so we have appointed DataRep
+(Data Protection Representative Limited, trading as DataRep) as our legal representative under
+Article 13 of the Digital Services Act. You can contact DataRep about these matters, including to
+report illegal content:
+
+- email [digitalrequest@datarep.com](mailto:digitalrequest@datarep.com), with "UserLAnd
+  Technologies, LLC" in the subject line;
+- use DataRep's web form at [datarep.com/data-request](https://www.datarep.com/data-request);
+- write to DataRep, 77 Camden Street Lower, Dublin, D02 XE80, Ireland. **Address letters to
+  "DataRep", not to UserLAnd Technologies, LLC,** or they may not reach DataRep, and say in the
+  letter that it is about UserLAnd Technologies, LLC; or
+- call +353 1 919 8899 (DataRep will ask you to follow up by email).
+
+For your personal data, see our representative under data protection law in the
+[privacy policy](/privacy/).
 
 ## No warranty
 
