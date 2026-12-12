@@ -3,6 +3,8 @@ path: '/privacy'
 title: 'Privacy Policy'
 ---
 
+*[Leer en español](/privacidad/)*
+
 Posted: December 11, 2026
 
 Effective: December 11, 2026

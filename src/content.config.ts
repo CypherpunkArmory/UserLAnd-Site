@@ -27,7 +27,13 @@ const pages = defineCollection({
 
 const legal = defineCollection({
   loader: glob({ pattern: '*/index.md', base: './src/content/legal' }),
-  schema: z.object({ path: z.string(), title: z.string() }),
+  // A translation sets its language and a description in that language.
+  schema: z.object({
+    path: z.string(),
+    title: z.string(),
+    lang: z.string().default('en'),
+    description: z.string().optional(),
+  }),
 });
 
 export const collections = { pages, legal };

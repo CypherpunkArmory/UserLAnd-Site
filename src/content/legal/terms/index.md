@@ -3,6 +3,8 @@ path: '/terms'
 title: 'Terms of Use'
 ---
 
+*[Leer en español](/terminos/)*
+
 Effective: December 11, 2026
 
 These terms apply to the Android apps of UserLAnd Technologies, LLC ("we"): UserLAnd, its standalone
@@ -26,6 +28,11 @@ UserLAnd Cloud runs a Linux machine for you on our servers.
 account and on your machines. Keep your devices secure: any device you have signed in on can reach
 your machines until you remove it or sign out.
 
+**Sanctions.** You can't use UserLAnd Cloud if you are in a country or region under comprehensive
+US sanctions, or if you are, or act for, a person, company or government blocked by US sanctions
+(for example, anyone on the US Treasury's Specially Designated Nationals list). We may refuse or
+close such accounts.
+
 **Trial and plans.** A new account gets a one-time free trial of a limited number of hours. Plans
 are monthly Google Play subscriptions, each with a number of hours of running time a month and a
 machine size (processor, memory and disk), as shown in the app. Running time counts while a
@@ -34,9 +41,13 @@ run out, and stops on its own after a period without any connection. Its files s
 
 **Changing or cancelling.** Change or cancel your plan in the app or in Google Play. Cancelling
 stops the next renewal; your plan lasts until the end of the period you paid for. Upgrades and
-downgrades take effect at once, with Google Play crediting the unused part of the old plan. Refunds
-are handled through Google Play. Deleting your account cancels your subscriptions with a prorated
-refund.
+downgrades take effect at once, with Google Play crediting the unused part of the old plan. Deleting
+your account cancels your subscriptions with a prorated refund.
+
+**Refunds.** If you ask within 14 days of your first UserLAnd Cloud payment, we refund it in full
+and end your plan, whatever the reason: email [support@userland.tech](mailto:support@userland.tech)
+from your Google account's email address. Google Play's own refund options also apply, and this
+doesn't limit any right to cancel or to a refund that the law where you live gives you.
 
 **When there's no plan.** If you no longer have a plan or trial time, your machines stop. We may
 delete them, with their files, 30 days after your plan or trial ended. The app warns you, with the
