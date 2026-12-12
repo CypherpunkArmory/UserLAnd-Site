@@ -46,8 +46,9 @@ your account cancels your subscriptions with a prorated refund.
 
 **Refunds.** If you ask within 14 days of your first UserLAnd Cloud payment, we refund it in full
 and end your plan, whatever the reason: email [support@userland.tech](mailto:support@userland.tech)
-from your Google account's email address. Google Play's own refund options also apply, and this
-doesn't limit any right to cancel or to a refund that the law where you live gives you.
+from your Google account's email address. We issue the refund within 5 business days. Google
+Play's own refund options also apply, and this doesn't limit any right to cancel or to a refund
+that the law where you live gives you.
 
 **When there's no plan.** If you no longer have a plan or trial time, your machines stop. We may
 delete them, with their files, 30 days after your plan or trial ended. The app warns you, with the
@@ -135,11 +136,23 @@ or punitive damages, or for lost data, profits or revenue. Our total liability f
 the apps or UserLAnd Cloud is limited to the amount you paid us in the 12 months before the claim.
 Some places don't allow these limitations, so they may not apply to you.
 
+## Country-specific information
+
+**Dominican Republic.** The 3-business-day reflection period and the 7-business-day trial period of
+Law 358-05 (article 62) are covered by our 14-day refund: ask within 14 days of your first payment
+and we refund it in full.
+
+**Honduras. Right of revocation:** you can revoke your subscription within 5 business days of
+taking it out, before you start using the service (Consumer Protection Law, article 59). Our 14-day
+refund covers this right and goes further, since you can ask for it even after using the service.
+We refund within 5 business days.
+
 ## General
 
 These terms are governed by the laws of the State of Oregon, USA, without regard to its
 conflict-of-law rules, except where the law where you live gives you rights that can't be waived.
 We may update these terms; we will post the new version here and, for a meaningful change to
 UserLAnd Cloud, tell you in the app before it takes effect. Questions: email
-[support@userland.tech](mailto:support@userland.tech), or write to UserLAnd Technologies, LLC,
+[support@userland.tech](mailto:support@userland.tech), call +1 503 765 6071, or write to UserLAnd
+Technologies, LLC,
 10258 SW 67th Ave., Tigard, OR 97223, USA.

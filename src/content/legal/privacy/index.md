@@ -128,7 +128,8 @@ UK, you have the right to:
 Residents of California and other places have similar rights. To use any of them, email
 [support@userland.tech](mailto:support@userland.tech) from the email address of your Google account
 (or tell us which account it is, and we'll confirm it's yours). In the EU, the EEA or the UK you
-can also go through our representative instead (see below). We answer within one month.
+can also go through our representative instead (see below). We answer within one month, or sooner
+where the law of your country requires it (see "Country-specific information").
 
 You also have the right to complain to a data protection authority, for example the one in the
 country where you live or work.
@@ -185,6 +186,22 @@ may ask for proof of your identity, so that we give your data only to you. DataR
 | Sweden | DataRep, S:t Johannesgatan 2, 4th floor, Malmo, SE - 211 46, Sweden |
 | United Kingdom | DataRep, 107-111 Fleet Street, London, EC4A 2AB, United Kingdom |
 
+## Country-specific information
+
+**Panama** (Law 81 of 2019 and Executive Decree 285 of 2021). We process your data because it is
+needed for our contract with you (Law 81, articles 6 and 8), and transfer it to the United States,
+where our servers are, because that is needed for that legal relationship (article 33). You have the
+rights of access, rectification, cancellation, objection and portability. We answer requests for
+access or portability within 10 business days, and for rectification, cancellation or objection
+within 5 business days, free of charge. If we don't, you can go to the Autoridad Nacional de
+Transparencia y Acceso a la Información (ANTAI), Dirección de Protección de Datos Personales,
+[protecciondedatos@antai.gob.pa](mailto:protecciondedatos@antai.gob.pa).
+
+**Dominican Republic** (Law 172-13). Your data is part of a database of UserLAnd Technologies, LLC,
+used to provide UserLAnd Cloud. We answer requests for access within 5 business days, and for
+rectification or deletion within 10 business days, free of charge. There is no data protection
+authority; you can bring a habeas data action in the courts (Constitution, article 70).
+
 ## Children
 
 Our apps and UserLAnd Cloud are not directed at children under 13, and we don't knowingly collect
@@ -200,6 +217,6 @@ effect.
 
 ## Contact
 
-Questions or concerns about privacy? Email [support@userland.tech](mailto:support@userland.tech).
-UserLAnd Technologies, LLC, 10258 SW 67th Ave., Tigard, OR 97223, USA. In the EU, the EEA or the
+Questions or concerns about privacy? Email [support@userland.tech](mailto:support@userland.tech)
+or call +1 503 765 6071. UserLAnd Technologies, LLC, 10258 SW 67th Ave., Tigard, OR 97223, USA. In the EU, the EEA or the
 UK, you can also contact our representative, DataRep (see above).

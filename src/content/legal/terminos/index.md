@@ -53,8 +53,9 @@ Eliminar tu cuenta cancela tus suscripciones con un reembolso proporcional.
 **Reembolsos.** Si lo pides dentro de los 14 días siguientes a tu primer pago de UserLAnd Cloud, te
 lo reembolsamos íntegramente y terminamos tu plan, sea cual sea el motivo: escribe a
 [support@userland.tech](mailto:support@userland.tech) desde la dirección de correo de tu cuenta de
-Google. También se aplican las opciones de reembolso propias de Google Play, y esto no limita
-ningún derecho de retracto, de cancelación o a un reembolso que te dé la ley del lugar donde vives.
+Google. Hacemos el reembolso en un plazo de 5 días hábiles. También se aplican las opciones de
+reembolso propias de Google Play, y esto no limita ningún derecho de retracto, de cancelación o a
+un reembolso que te dé la ley del lugar donde vives.
 
 **Cuando no hay plan.** Si ya no tienes un plan ni tiempo de prueba, tus máquinas se detienen.
 Podemos eliminarlas, con sus archivos, 30 días después de que terminara tu plan o tu prueba. La app
@@ -148,11 +149,23 @@ responsabilidad total por cualquier reclamación relacionada con las apps o User
 a la cantidad que nos pagaste en los 12 meses anteriores a la reclamación. Algunos lugares no
 permiten estas limitaciones, por lo que puede que no se apliquen a ti.
 
+## Información por país
+
+**República Dominicana.** El periodo de reflexión de 3 días hábiles y el periodo de prueba de 7 días
+hábiles de la Ley 358-05 (artículo 62) quedan cubiertos por nuestro reembolso de 14 días: pídelo
+dentro de los 14 días siguientes a tu primer pago y te lo reembolsamos íntegramente.
+
+**Honduras. Derecho de revocación:** puedes revocar tu suscripción dentro de los 5 días hábiles
+siguientes a contratarla, antes de empezar a usar el servicio (Ley de Protección al Consumidor,
+artículo 59). Nuestro reembolso de 14 días cubre este derecho y va más allá, ya que puedes pedirlo
+aunque ya hayas usado el servicio. Hacemos el reembolso en un plazo de 5 días hábiles.
+
 ## General
 
 Estos términos se rigen por las leyes del Estado de Oregón (EE. UU.), sin tener en cuenta sus normas
 sobre conflictos de leyes, salvo cuando la ley del lugar donde vives te otorgue derechos a los que no
 se puede renunciar. Podemos actualizar estos términos; publicaremos aquí la nueva versión y, ante un
 cambio significativo en UserLAnd Cloud, te avisaremos en la app antes de que entre en vigor.
-Preguntas: escribe a [support@userland.tech](mailto:support@userland.tech), o por correo postal a
+Preguntas: escribe a [support@userland.tech](mailto:support@userland.tech), llama al +1 503 765 6071,
+o escribe por correo postal a
 UserLAnd Technologies, LLC, 10258 SW 67th Ave., Tigard, OR 97223, USA.

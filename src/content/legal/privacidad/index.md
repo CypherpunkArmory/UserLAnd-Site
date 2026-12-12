@@ -140,7 +140,8 @@ Las personas que viven en California y en otros lugares tienen derechos similare
 cualquiera de ellos, escribe a [support@userland.tech](mailto:support@userland.tech) desde la
 dirección de correo de tu cuenta de Google (o dinos de qué cuenta se trata y confirmaremos que es
 tuya). En la UE, el EEE o el Reino Unido también puedes hacerlo a través de nuestro representante
-(ver más abajo). Respondemos en un plazo de un mes, o antes si la ley de tu país lo exige.
+(ver más abajo). Respondemos en un plazo de un mes, o antes si la ley de tu país lo exige (ver
+"Información por país").
 
 También tienes derecho a presentar una reclamación ante una autoridad de protección de datos, por
 ejemplo la del país donde vives o trabajas.
@@ -198,6 +199,23 @@ le envíes.
 | Rumania | DataRep, 15 Piaţa Charles de Gaulle, nr. 1-T, Bucureşti, Sectorul 1, 011857, Romania |
 | Suecia | DataRep, S:t Johannesgatan 2, 4th floor, Malmo, SE - 211 46, Sweden |
 
+## Información por país
+
+**Panamá** (Ley 81 de 2019 y Decreto Ejecutivo 285 de 2021). Tratamos tus datos porque son
+necesarios para nuestro contrato contigo (Ley 81, artículos 6 y 8), y los transferimos a los
+Estados Unidos, donde están nuestros servidores, porque es necesario para esa relación jurídica
+(artículo 33). Tienes los derechos de acceso, rectificación, cancelación, oposición y portabilidad.
+Respondemos a las solicitudes de acceso o portabilidad en un plazo de 10 días hábiles, y a las de
+rectificación, cancelación u oposición en un plazo de 5 días hábiles, sin costo. Si no lo hacemos,
+puedes acudir a la Autoridad Nacional de Transparencia y Acceso a la Información (ANTAI), Dirección
+de Protección de Datos Personales, [protecciondedatos@antai.gob.pa](mailto:protecciondedatos@antai.gob.pa).
+
+**República Dominicana** (Ley 172-13). Tus datos forman parte de una base de datos de UserLAnd
+Technologies, LLC, que se usa para prestar UserLAnd Cloud. Respondemos a las solicitudes de acceso
+en un plazo de 5 días hábiles, y a las de rectificación o eliminación en un plazo de 10 días
+hábiles, sin costo. No hay una autoridad de protección de datos; puedes ejercer la acción de hábeas
+data ante los tribunales (Constitución, artículo 70).
+
 ## Niños
 
 Nuestras apps y UserLAnd Cloud no están dirigidas a menores de 13 años, y no recopilamos a sabiendas
@@ -214,6 +232,6 @@ electrónico antes de que entre en vigor.
 ## Contacto
 
 ¿Preguntas o inquietudes sobre privacidad? Escribe a
-[support@userland.tech](mailto:support@userland.tech). UserLAnd Technologies, LLC, 10258 SW 67th
+[support@userland.tech](mailto:support@userland.tech) o llama al +1 503 765 6071. UserLAnd Technologies, LLC, 10258 SW 67th
 Ave., Tigard, OR 97223, EE. UU. En la UE, el EEE o el Reino Unido, también puedes dirigirte a
 nuestro representante, DataRep (ver arriba).
