@@ -151,14 +151,64 @@ permiten estas limitaciones, por lo que puede que no se apliquen a ti.
 
 ## Información por país
 
-**República Dominicana.** El periodo de reflexión de 3 días hábiles y el periodo de prueba de 7 días
-hábiles de la Ley 358-05 (artículo 62) quedan cubiertos por nuestro reembolso de 14 días: pídelo
-dentro de los 14 días siguientes a tu primer pago y te lo reembolsamos íntegramente.
+En cada uno de estos países, pide un reembolso, o ejerce tu derecho de retracto, escribiendo a
+[support@userland.tech](mailto:support@userland.tech) desde la dirección de correo de tu cuenta de
+Google, como en "Reembolsos". Hacemos el reembolso en un plazo de 5 días hábiles.
+
+**Bolivia.** Después de que te suscribas a UserLAnd Cloud, te enviamos por correo una copia de estos
+términos (Ley 453, artículo 40).
+
+**Chile** (Ley 19.496). **Derecho a retracto:** puedes retractarte de tu suscripción a UserLAnd Cloud
+dentro de los 10 días siguientes a contratarla (artículo 3 bis). Nuestro reembolso de 14 días cubre
+este derecho y va más allá. Después de que te suscribas, te enviamos por correo una confirmación con
+una copia íntegra de estos términos (artículo 12 A). Puedes poner fin a tu suscripción en cualquier
+momento, en la app o en Google Play, con la misma facilidad con que la contrataste. El proveedor es
+UserLAnd Technologies, LLC, una sociedad de responsabilidad limitada del Estado de Oregón, EE. UU.,
+representada por su administrador, Corbin Champion. También puedes presentar un reclamo ante el Servicio
+Nacional del Consumidor ([sernac.cl](https://www.sernac.cl)).
+
+**Colombia** (Ley 1480 de 2011). **Derecho de retracto:** puedes retractarte de tu suscripción a
+UserLAnd Cloud dentro de los 5 días hábiles siguientes a contratarla (artículo 47). Nuestro reembolso
+de 14 días cubre este derecho y va más allá, ya que puedes pedirlo aunque ya hayas empezado a usar el
+servicio. Tu plan se renueva cada mes hasta que lo canceles, lo que puedes hacer en cualquier
+momento. Para preguntas o reclamos después de tu compra, contáctanos en el correo, el teléfono o la
+dirección que figuran al final de estos términos. Si lo pides, te enviamos una copia de estos
+términos en un plazo de 3 días. Nada de lo dispuesto en "Sin garantía" o "Limitación de
+responsabilidad" limita la garantía y los derechos que te da la Ley 1480.
+
+**Costa Rica** (Ley 7472). **Derecho de retracto:** puedes retractarte de tu suscripción a UserLAnd
+Cloud dentro de los 8 días hábiles siguientes a contratarla (artículo 40). Nuestro reembolso de 14
+días cubre este derecho y va más allá. Tu plan se renueva cada mes hasta que lo canceles; cancelar
+detiene la siguiente renovación, y tu plan dura hasta el final del periodo que pagaste. Envía tus
+preguntas o reclamos a [support@userland.tech](mailto:support@userland.tech) o llama al
++1 503 765 6071; respondemos en un plazo de 10 días hábiles.
+
+**El Salvador** (Ley de Protección al Consumidor). **Derecho de retracto:** puedes retractarte de tu
+suscripción a UserLAnd Cloud dentro de los 8 días siguientes a contratarla, antes de empezar a usar
+el servicio (artículo 13-A). Nuestro reembolso de 14 días cubre este derecho y va más allá, ya que
+puedes pedirlo aunque ya hayas empezado a usar el servicio.
+
+**Guatemala** (Ley de Protección al Consumidor y Usuario, Decreto 006-2003). **Derecho de retracto:**
+puedes retractarte de tu suscripción a UserLAnd Cloud dentro de los 5 días hábiles siguientes a
+contratarla (artículo 51). Nuestro reembolso de 14 días cubre este derecho y va más allá. Aceptas
+estos términos y nuestra política de privacidad, ambos enlazados donde los aceptas, al iniciar
+sesión en UserLAnd Cloud. Después de que te suscribas, te enviamos por correo una copia de estos
+términos (artículo 50).
 
 **Honduras. Derecho de revocación:** puedes revocar tu suscripción dentro de los 5 días hábiles
 siguientes a contratarla, antes de empezar a usar el servicio (Ley de Protección al Consumidor,
 artículo 59). Nuestro reembolso de 14 días cubre este derecho y va más allá, ya que puedes pedirlo
-aunque ya hayas usado el servicio. Hacemos el reembolso en un plazo de 5 días hábiles.
+aunque ya hayas usado el servicio.
+
+**Nicaragua** (Ley 842). **Derecho de retracto:** puedes retractarte de tu suscripción a UserLAnd
+Cloud dentro de los 5 días hábiles siguientes a contratarla (artículo 81). Nuestro reembolso de 14
+días cubre este derecho y va más allá. Después de que te suscribas, te enviamos por correo una copia
+de estos términos (artículo 80). Nuestro teléfono, dirección y correo figuran al final de estos
+términos, y cómo protegemos tus datos, en nuestra [política de privacidad](/privacidad/).
+
+**República Dominicana.** El periodo de reflexión de 3 días hábiles y el periodo de prueba de 7 días
+hábiles de la Ley 358-05 (artículo 62) quedan cubiertos por nuestro reembolso de 14 días: pídelo
+dentro de los 14 días siguientes a tu primer pago y te lo reembolsamos íntegramente.
 
 ## General
 

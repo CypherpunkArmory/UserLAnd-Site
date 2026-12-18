@@ -138,14 +138,60 @@ Some places don't allow these limitations, so they may not apply to you.
 
 ## Country-specific information
 
+In each of these countries, ask for a refund, or use your right to withdraw, by emailing
+[support@userland.tech](mailto:support@userland.tech) from your Google account's email address, as
+under "Refunds". We refund within 5 business days.
+
+**Bolivia.** After you subscribe to UserLAnd Cloud, we email you a copy of these terms (Law 453,
+article 40).
+
+**Chile** (Law 19.496). **Right of withdrawal (derecho a retracto):** you can withdraw from your
+UserLAnd Cloud subscription within 10 days of taking it out (article 3 bis). Our 14-day refund
+covers this right and goes further. After you subscribe, we email you a confirmation with a full
+copy of these terms (article 12 A). You can end your subscription at any time, in the app or in
+Google Play, as easily as you took it out. The seller is UserLAnd Technologies, LLC, a limited
+liability company of the State of Oregon, USA, represented by its manager, Corbin Champion. You can also
+take a complaint to the Servicio Nacional del Consumidor ([sernac.cl](https://www.sernac.cl)).
+
+**Colombia** (Law 1480 of 2011). **Right of withdrawal (derecho de retracto):** you can withdraw
+from your UserLAnd Cloud subscription within 5 business days of taking it out (article 47). Our
+14-day refund covers this right and goes further, since you can ask for it even after you start
+using the service. Your plan renews every month until you cancel it, which you can do at any time.
+For questions or complaints after your purchase, contact us at the email, phone or address at the
+end of these terms. On request, we send you a copy of these terms within 3 days. Nothing in "No
+warranty" or "Limitation of liability" limits the guarantee and the rights Law 1480 gives you.
+
+**Costa Rica** (Law 7472). **Right of withdrawal (derecho de retracto):** you can withdraw from your
+UserLAnd Cloud subscription within 8 business days of taking it out (article 40). Our 14-day refund
+covers this right and goes further. Your plan renews every month until you cancel it; cancelling
+stops the next renewal, and your plan lasts until the end of the period you paid for. Send
+questions or complaints to [support@userland.tech](mailto:support@userland.tech) or call
++1 503 765 6071; we answer within 10 business days.
+
 **Dominican Republic.** The 3-business-day reflection period and the 7-business-day trial period of
 Law 358-05 (article 62) are covered by our 14-day refund: ask within 14 days of your first payment
 and we refund it in full.
 
+**El Salvador** (Consumer Protection Law). **Right of withdrawal (derecho de retracto):** you can
+withdraw from your UserLAnd Cloud subscription within 8 days of taking it out, before you start
+using the service (article 13-A). Our 14-day refund covers this right and goes further, since you
+can ask for it even after you start using the service.
+
+**Guatemala** (Consumer and User Protection Law, Decree 006-2003). **Right of withdrawal (derecho de
+retracto):** you can withdraw from your UserLAnd Cloud subscription within 5 business days of taking
+it out (article 51). Our 14-day refund covers this right and goes further. You agree to these terms
+and to our privacy policy, both linked where you agree, when you sign in to UserLAnd Cloud. After
+you subscribe, we email you a copy of these terms (article 50).
+
 **Honduras. Right of revocation:** you can revoke your subscription within 5 business days of
 taking it out, before you start using the service (Consumer Protection Law, article 59). Our 14-day
 refund covers this right and goes further, since you can ask for it even after using the service.
-We refund within 5 business days.
+
+**Nicaragua** (Law 842). **Right of withdrawal (derecho de retracto):** you can withdraw from your
+UserLAnd Cloud subscription within 5 business days of taking it out (article 81). Our 14-day refund
+covers this right and goes further. After you subscribe, we email you a copy of these terms
+(article 80). Our phone, address and email are at the end of these terms, and how we protect your
+data is in our [privacy policy](/privacy/).
 
 ## General
 

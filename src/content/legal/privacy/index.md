@@ -53,6 +53,16 @@ need a Google account to use it, and without the rest it can't work. "Legitimate
 we use the data for the reasons given, which we have weighed against your interests; you can object
 (see "Your rights").
 
+**Your consent, in some countries.** In Bolivia, Chile, Colombia, Costa Rica, El Salvador,
+Guatemala and Nicaragua, you sign in to UserLAnd Cloud only after ticking a box, unticked to start
+with, to agree to our terms and to our handling of your personal data as this policy describes,
+including storing it on servers in the United States with the companies listed under "Who else is
+involved". We keep a record of that consent: your account, your Google Play country, when you
+agreed, and the version and language of the text you agreed to. You can withdraw your consent at
+any time by deleting your account or by emailing us. UserLAnd Cloud can't work without this data,
+so withdrawing it ends your use of UserLAnd Cloud, and we delete your data as described under
+"Deleting your data".
+
 **Your machines' contents.** Everything on a cloud machine is stored on our servers. We don't look
 at it, except as needed to keep the service running, to investigate abuse of our terms (such as
 attacks on others or mass mailing), or when required by law. Connections to UserLAnd Cloud are
@@ -96,6 +106,7 @@ required by law.
 - Server logs, 30 days.
 - Records of what a machine set off (when, which machine, and what was detected), 90 days. If you
   delete your account they no longer say whose machine it was.
+- Records of your consent, where we ask for it, as long as your account exists.
 - Your emails with us, 1 year.
 - Backups of our account database (which don't include your machines' files), 14 days.
 - After you delete your account we keep only a one-way hash of your Google account ID together
@@ -188,6 +199,91 @@ may ask for proof of your identity, so that we give your data only to you. DataR
 
 ## Country-specific information
 
+In each of these countries, use your rights by emailing
+[support@userland.tech](mailto:support@userland.tech) or calling +1 503 765 6071, as under "Your
+rights". Requests are free of charge.
+
+**Bolivia.** We use your data for the purposes in the table under "UserLAnd Cloud", with the consent
+you give when you sign in. OVHcloud and Google handle it only on our behalf and on our instructions,
+as described under "Who else is involved"; we don't give it to anyone to use for their own purposes.
+You can ask to know what data we hold about you, and to have it corrected, updated or deleted, and
+you can withdraw your consent. There is no data protection authority; you can bring an Acción de
+Protección de Privacidad in the courts (Constitution, articles 130 and 131).
+
+**Chile** (Law 19.628). We process your data with the authorization you give when you sign in, which
+you can revoke. We don't make your data available to the public. You have the right to know what
+data we hold about you, where it came from, what it is for and who it is given to, and to have it
+modified, deleted or blocked, and to a free copy of it. These rights can't be limited by any
+agreement. We answer your request within 2 business days; if we don't, you can go to the courts
+(article 16).
+
+**Colombia** (Law 1581 of 2012 and Decree 1377 of 2013). This policy is our policy for processing
+personal data. We process your data only with your prior, express and informed authorization, which
+you give when you sign in, and we keep proof of it. The purposes are those in the table under
+"UserLAnd Cloud". You have the right to:
+
+- know, update and correct your data;
+- ask for proof of your authorization;
+- be told, on request, how your data has been used;
+- withdraw your authorization or ask us to delete your data, unless a legal or contractual duty
+  requires us to keep it;
+- see your data free of charge, at least once a month and whenever this policy changes
+  substantially; and
+- complain to the Superintendencia de Industria y Comercio (SIC), Delegatura para la Protección de
+  Datos Personales ([sic.gov.co](https://www.sic.gov.co)), once you have made your request to us.
+
+We handle requests ourselves, at the email and phone above. To ask what data we hold or how it is used (a consulta), write to us; we answer within
+10 business days, or tell you why we need up to 5 more. To have data corrected, updated or deleted,
+or to report that we haven't followed the law (a reclamo), write to us with your name, a description
+of what you want and why, your address, and any documents you want to rely on. If anything is
+missing, we ask for it within 5 business days; if you don't send it within 2 months, we take the
+reclamo as withdrawn. Within 2 business days of receiving a complete reclamo, we mark your data as
+"reclamo en trámite", and we answer within 15 business days, or tell you why we need up to 8 more.
+UserLAnd Cloud is for people 18 or older, or younger with a parent's or guardian's authorization. We
+will announce any change to who controls your data, or to what we use it for, before it applies,
+and ask for your authorization again for any new purpose. This policy applies from the date at the
+top, and our database is kept as long as we provide UserLAnd Cloud, with each item kept as described
+under "How long we keep it". The United States, where our servers are, is among the countries the
+SIC considers to have an adequate level of protection.
+
+**Costa Rica** (Law 8968 and its regulations). Your data is part of a database of UserLAnd
+Technologies, LLC (Oregon registry number 175721696), used to provide UserLAnd Cloud. Only we, and OVHcloud and
+Google on our behalf (see "Who else is involved"), have access to it. All the data in the table
+under "UserLAnd Cloud" is needed for the service: without it you can't use UserLAnd Cloud. We
+process it, and store it in the United States, only with the express written consent you give in a
+separate step when you sign in. You have the right to access, correct and delete your data, and to
+decide whether it may be given to others; we answer within 5 business days, and act on a
+withdrawal of consent within 5 business days. Our security measures are described under "Your
+machines' contents": connections are encrypted, and so are the stored copies of your machines. If
+you aren't satisfied with our answer, you can complain to the Agencia de Protección de Datos de los
+Habitantes (Prodhab), attaching the request you made to us.
+
+**Dominican Republic** (Law 172-13). Your data is part of a database of UserLAnd Technologies, LLC,
+used to provide UserLAnd Cloud. We answer requests for access within 5 business days, and for
+rectification or deletion within 10 business days, free of charge. There is no data protection
+authority; you can bring a habeas data action in the courts (Constitution, article 70).
+
+**El Salvador** (Personal Data Protection Law, Legislative Decree 144 of 2024). We process the data
+in the table under "UserLAnd Cloud" because it is needed for our contract with you (article 28(f)),
+including the server logs and network counts we use to keep the service secure. We transfer it to
+the United States with the consent you give when you sign in. The companies that process it for us
+are OVH US LLC, 11950 Democracy Drive, Suite 300, Reston, VA 20190, USA, and Google LLC, 1600
+Amphitheatre Parkway, Mountain View, CA 94043, USA. Our database has backups, kept in another US
+data centre, as described under "How long we keep it". UserLAnd Cloud doesn't use cookies. Without
+your data, or with wrong data, we can't provide UserLAnd Cloud. We answer your requests within 20
+business days, or tell you why we need up to 20 more, and act on a withdrawal of consent within 5
+business days. You can complain to the Agencia de Ciberseguridad del Estado (ACE), Dirección de
+Protección de Datos Personales.
+
+**Nicaragua** (Law 787). Your data is part of a database of UserLAnd Technologies, LLC, used to
+provide UserLAnd Cloud. All the data in the table under "UserLAnd Cloud" is needed for the service:
+without it, or with wrong data, you can't use UserLAnd Cloud. Server logs of connections are
+collected automatically. We process your data, and store it in the United States with OVHcloud and
+Google, only with the consent you give when you sign in. You have the right to access your data and
+to have it corrected, completed, added to, updated or deleted. We answer requests for access within
+10 business days, and for correction or deletion within 5 business days. You can complain to the
+Dirección de Protección de Datos Personales of the Ministerio de Hacienda y Crédito Público.
+
 **Panama** (Law 81 of 2019 and Executive Decree 285 of 2021). We process your data because it is
 needed for our contract with you (Law 81, articles 6 and 8), and transfer it to the United States,
 where our servers are, because that is needed for that legal relationship (article 33). You have the
@@ -196,11 +292,6 @@ access or portability within 10 business days, and for rectification, cancellati
 within 5 business days, free of charge. If we don't, you can go to the Autoridad Nacional de
 Transparencia y Acceso a la Información (ANTAI), Dirección de Protección de Datos Personales,
 [protecciondedatos@antai.gob.pa](mailto:protecciondedatos@antai.gob.pa).
-
-**Dominican Republic** (Law 172-13). Your data is part of a database of UserLAnd Technologies, LLC,
-used to provide UserLAnd Cloud. We answer requests for access within 5 business days, and for
-rectification or deletion within 10 business days, free of charge. There is no data protection
-authority; you can bring a habeas data action in the courts (Constitution, article 70).
 
 ## Children
 

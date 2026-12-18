@@ -58,6 +58,16 @@ Para prestarlo recopilamos:
 funcionar. "Intereses legítimos" significa que usamos los datos por los motivos indicados, que hemos
 sopesado frente a tus intereses; puedes oponerte (ver "Tus derechos").
 
+**Tu consentimiento, en algunos países.** En Bolivia, Chile, Colombia, Costa Rica, El Salvador,
+Guatemala y Nicaragua, inicias sesión en UserLAnd Cloud solo después de marcar una casilla, que
+empieza sin marcar, para aceptar nuestros términos y el tratamiento de tus datos personales que
+describe esta política, incluido su almacenamiento en servidores en los Estados Unidos con las
+empresas indicadas en "Quién más interviene". Guardamos un registro de ese consentimiento: tu
+cuenta, tu país de Google Play, cuándo lo diste, y la versión y el idioma del texto que aceptaste.
+Puedes retirar tu consentimiento en cualquier momento eliminando tu cuenta o escribiéndonos.
+UserLAnd Cloud no puede funcionar sin estos datos, así que retirarlo pone fin a tu uso de UserLAnd
+Cloud, y eliminamos tus datos como se describe en "Eliminar tus datos".
+
 **El contenido de tus máquinas.** Todo lo que hay en una máquina en la nube se guarda en nuestros
 servidores. No lo miramos, salvo en la medida necesaria para mantener el servicio en
 funcionamiento, para investigar abusos de nuestros términos (como ataques a terceros o envíos
@@ -104,6 +114,7 @@ con nadie más, salvo que la ley lo exija.
 - Registros del servidor, 30 días.
 - Registros de lo que provocó una máquina (cuándo, qué máquina y qué se detectó), 90 días. Si
   eliminas tu cuenta, dejan de indicar de quién era la máquina.
+- Los registros de tu consentimiento, donde lo pedimos, mientras exista tu cuenta.
 - Tus correos con nosotros, 1 año.
 - Copias de seguridad de nuestra base de datos de cuentas (que no incluyen los archivos de tus
   máquinas), 14 días.
@@ -200,6 +211,94 @@ le envíes.
 | Suecia | DataRep, S:t Johannesgatan 2, 4th floor, Malmo, SE - 211 46, Sweden |
 
 ## Información por país
+
+En cada uno de estos países, ejerce tus derechos escribiendo a
+[support@userland.tech](mailto:support@userland.tech) o llamando al +1 503 765 6071, como en "Tus
+derechos". Las solicitudes son gratuitas.
+
+**Bolivia.** Usamos tus datos para las finalidades de la tabla de "UserLAnd Cloud", con el
+consentimiento que das al iniciar sesión. OVHcloud y Google los tratan solo por cuenta nuestra y
+siguiendo nuestras instrucciones, como se describe en "Quién más interviene"; no se los damos a nadie
+para que los use con fines propios. Puedes pedir saber qué datos tenemos sobre ti, y que se
+corrijan, actualicen o eliminen, y puedes retirar tu consentimiento. No hay una autoridad de
+protección de datos; puedes interponer una Acción de Protección de Privacidad ante los tribunales
+(Constitución, artículos 130 y 131).
+
+**Chile** (Ley 19.628). Tratamos tus datos con la autorización que das al iniciar sesión, que puedes
+revocar. No ponemos tus datos a disposición del público. Tienes derecho a saber qué datos tenemos
+sobre ti, su procedencia, su finalidad y a quién se comunican, a que se modifiquen, eliminen o
+bloqueen, y a una copia gratuita de ellos. Estos derechos no pueden limitarse por ningún acuerdo.
+Respondemos a tu solicitud en un plazo de 2 días hábiles; si no lo hacemos, puedes acudir a los
+tribunales (artículo 16).
+
+**Colombia** (Ley 1581 de 2012 y Decreto 1377 de 2013). Esta política es nuestra política de
+tratamiento de datos personales. Tratamos tus datos solo con tu autorización previa, expresa e
+informada, que das al iniciar sesión, y conservamos prueba de ella. Las finalidades son las de la
+tabla de "UserLAnd Cloud". Tienes derecho a:
+
+- conocer, actualizar y rectificar tus datos;
+- solicitar prueba de tu autorización;
+- ser informado, previa solicitud, del uso que se ha dado a tus datos;
+- revocar tu autorización o pedir que eliminemos tus datos, salvo que un deber legal o contractual
+  nos obligue a conservarlos;
+- consultar tus datos gratuitamente, al menos una vez al mes y cada vez que esta política cambie de
+  forma sustancial; y
+- presentar quejas ante la Superintendencia de Industria y Comercio (SIC), Delegatura para la
+  Protección de Datos Personales ([sic.gov.co](https://www.sic.gov.co)), después de haber hecho tu
+  solicitud ante nosotros.
+
+Atendemos las solicitudes directamente, en el correo y el teléfono indicados arriba. Para saber qué
+datos tenemos o cómo se usan (una consulta), escríbenos; respondemos en un plazo de 10 días
+hábiles, o te explicamos por qué necesitamos hasta 5 más. Para que se corrijan, actualicen o
+eliminen datos, o para informar de que no hemos cumplido la ley (un reclamo), escríbenos con tu
+nombre, una descripción de lo que pides y por qué, tu dirección y los documentos que quieras
+aportar. Si falta algo, te lo pedimos en un plazo de 5 días hábiles; si no lo envías en 2 meses,
+entendemos que has desistido del reclamo. En un plazo de 2 días hábiles desde que recibimos un
+reclamo completo, marcamos tus datos con la leyenda "reclamo en trámite", y respondemos en un plazo
+de 15 días hábiles, o te explicamos por qué necesitamos hasta 8 más. UserLAnd Cloud es para mayores
+de 18 años, o menores con la autorización de su padre, madre o tutor. Anunciaremos cualquier cambio
+en el responsable de tus datos, o en su finalidad, antes de que se aplique, y te pediremos de nuevo
+tu autorización para cualquier finalidad nueva. Esta política rige desde la fecha indicada al
+principio, y nuestra base de datos se mantiene mientras prestemos UserLAnd Cloud, conservando cada
+dato como se describe en "Cuánto tiempo la conservamos". Los Estados Unidos, donde están nuestros
+servidores, están entre los países que la SIC considera con un nivel adecuado de protección.
+
+**Costa Rica** (Ley 8968 y su reglamento). Tus datos forman parte de una base de datos de UserLAnd
+Technologies, LLC (número de registro en Oregón 175721696), que se usa para prestar UserLAnd Cloud. Solo
+nosotros, y OVHcloud y Google por cuenta nuestra (ver "Quién más interviene"), tenemos acceso a
+ellos. Todos los datos de la tabla de "UserLAnd Cloud" son necesarios para el servicio: sin ellos no
+puedes usar UserLAnd Cloud. Los tratamos, y los almacenamos en los Estados Unidos, solo con el
+consentimiento expreso y por escrito que das en un paso aparte al iniciar sesión. Tienes derecho a
+acceder a tus datos, rectificarlos y eliminarlos, y a decidir si pueden comunicarse a otros;
+respondemos en un plazo de 5 días hábiles, y atendemos la revocación de tu consentimiento en un
+plazo de 5 días hábiles. Nuestras medidas de seguridad se describen en "El contenido de tus
+máquinas": las conexiones están cifradas, y también las copias almacenadas de tus máquinas. Si no
+quedas satisfecho con nuestra respuesta, puedes presentar una denuncia ante la Agencia de
+Protección de Datos de los Habitantes (Prodhab), adjuntando la solicitud que nos hiciste.
+
+**El Salvador** (Ley para la Protección de Datos Personales, Decreto Legislativo 144 de 2024).
+Tratamos los datos de la tabla de "UserLAnd Cloud" porque son necesarios para nuestro contrato
+contigo (artículo 28, letra f), incluidos los registros del servidor y los recuentos de red que
+usamos para mantener seguro el servicio. Los transferimos a los Estados Unidos con el
+consentimiento que das al iniciar sesión. Las empresas que los tratan por cuenta nuestra son OVH US
+LLC, 11950 Democracy Drive, Suite 300, Reston, VA 20190, EE. UU., y Google LLC, 1600 Amphitheatre
+Parkway, Mountain View, CA 94043, EE. UU. Nuestra base de datos tiene copias de seguridad, guardadas
+en otro centro de datos de los EE. UU., como se describe en "Cuánto tiempo la conservamos". UserLAnd
+Cloud no usa cookies. Sin tus datos, o con datos erróneos, no podemos prestarte UserLAnd Cloud.
+Respondemos a tus solicitudes en un plazo de 20 días hábiles, o te explicamos por qué necesitamos
+hasta 20 más, y atendemos la revocación de tu consentimiento en un plazo de 5 días hábiles. Puedes
+presentar una denuncia ante la Agencia de Ciberseguridad del Estado (ACE), Dirección de Protección de
+Datos Personales.
+
+**Nicaragua** (Ley 787). Tus datos forman parte de una base de datos de UserLAnd Technologies, LLC,
+que se usa para prestar UserLAnd Cloud. Todos los datos de la tabla de "UserLAnd Cloud" son
+necesarios para el servicio: sin ellos, o con datos erróneos, no puedes usar UserLAnd Cloud. Los
+registros de conexiones del servidor se recogen automáticamente. Tratamos tus datos, y los
+almacenamos en los Estados Unidos con OVHcloud y Google, solo con el consentimiento que das al
+iniciar sesión. Tienes derecho a acceder a tus datos y a que se rectifiquen, complementen, incluyan,
+actualicen o eliminen. Respondemos a las solicitudes de acceso en un plazo de 10 días hábiles, y a
+las de rectificación o eliminación en un plazo de 5 días hábiles. Puedes presentar una denuncia ante
+la Dirección de Protección de Datos Personales del Ministerio de Hacienda y Crédito Público.
 
 **Panamá** (Ley 81 de 2019 y Decreto Ejecutivo 285 de 2021). Tratamos tus datos porque son
 necesarios para nuestro contrato contigo (Ley 81, artículos 6 y 8), y los transferimos a los
