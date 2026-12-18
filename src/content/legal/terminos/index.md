@@ -7,7 +7,7 @@ description: 'Términos de uso de los productos de UserLAnd Technologies.'
 
 *[Read in English](/terms/)*
 
-Vigentes: 11 de diciembre de 2026
+Vigentes: 17 de diciembre de 2026
 
 Estos términos se aplican a las apps para Android de UserLAnd Technologies, LLC ("nosotros"):
 UserLAnd, sus apps de Linux independientes y nuestras apps de juegos, y a UserLAnd Cloud. Al usarlas

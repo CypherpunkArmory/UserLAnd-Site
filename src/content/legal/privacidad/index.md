@@ -7,9 +7,9 @@ description: 'Política de privacidad de los productos de UserLAnd Technologies.
 
 *[Read in English](/privacy/)*
 
-Publicada: 11 de diciembre de 2026
+Publicada: 17 de diciembre de 2026
 
-Vigente: 11 de diciembre de 2026
+Vigente: 17 de diciembre de 2026
 
 Esta política describe qué datos recopila UserLAnd Technologies, LLC ("nosotros") cuando usas
 nuestras apps para Android (UserLAnd, sus apps de Linux independientes y nuestras apps de juegos) y

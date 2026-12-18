@@ -5,9 +5,9 @@ title: 'Privacy Policy'
 
 *[Leer en español](/privacidad/)*
 
-Posted: December 11, 2026
+Posted: December 17, 2026
 
-Effective: December 11, 2026
+Effective: December 17, 2026
 
 This policy describes what UserLAnd Technologies, LLC ("we") collects when you use our Android apps
 (UserLAnd, its standalone Linux apps and our game apps) and UserLAnd Cloud, why, on what legal

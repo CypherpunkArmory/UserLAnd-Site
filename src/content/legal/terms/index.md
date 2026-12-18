@@ -5,7 +5,7 @@ title: 'Terms of Use'
 
 *[Leer en español](/terminos/)*
 
-Effective: December 11, 2026
+Effective: December 17, 2026
 
 These terms apply to the Android apps of UserLAnd Technologies, LLC ("we"): UserLAnd, its standalone
 Linux apps and our game apps, and to UserLAnd Cloud. By using them you agree to these terms and to
